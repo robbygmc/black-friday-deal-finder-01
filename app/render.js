@@ -11,6 +11,9 @@ const CATEGORY_MARKS = {
   Laptops: 'M5 5h14v10H5zM3 19h18',
   Tablets: 'M6 3h12v18H6zM11 18h2',
   'PC Parts': 'M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4',
+  Gaming: 'M6 9h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.4 1.8L15 15H9l-1.6 1.8A3 3 0 0 1 2 15v-2a4 4 0 0 1 4-4zM7 12v3M5.5 13.5h3M16 12h.01M18.5 14h.01',
+  Phones: 'M7 2h10v20H7zM11 18h2',
+  Wearables: 'M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM9 3h6M9 21h6M10 8v2l2 2',
 };
 
 function mark(category) {
@@ -65,7 +68,7 @@ export function renderGrid(container, deals, rankedIds) {
 }
 
 export function renderComparison(container, deals) {
-  const group = deals.filter((deal) => deal.compareGroup === 'airpods-pro-3');
+  const group = deals.filter((deal) => deal.compareGroup === 'ipad-a16');
   if (group.length < 2) {
     container.innerHTML = '';
     return;
@@ -84,7 +87,7 @@ export function renderComparison(container, deals) {
   const gap = money(rest[0].price - winner.price);
   container.innerHTML = `
     <h2>Same product, two stores</h2>
-    <p class="compare-intro">Apple AirPods Pro 3 — ${winner.store} wins by ${gap}. Both prices checked ${CHECKED_AT}.</p>
+    <p class="compare-intro">Apple 11-inch iPad A16 (128GB) — ${winner.store} wins by ${gap}. Both prices checked ${CHECKED_AT}.</p>
     ${rows}`;
 }
 

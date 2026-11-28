@@ -78,11 +78,13 @@ function applyFilters() {
 
 function renderStats() {
   const stores = new Set(DEALS.map((deal) => deal.store)).size;
+  const categories = new Set(DEALS.map((deal) => deal.category)).size;
   const best = Math.max(...DEALS.map((deal) => discountPct(deal)));
   const topScore = Math.max(...DEALS.map((deal) => valueScore(deal)));
   els.stats.innerHTML = `
     <span><strong>${DEALS.length}</strong> checked deals</span>
     <span><strong>${stores}</strong> stores</span>
+    <span><strong>${categories}</strong> categories</span>
     <span>up to <strong>${best}%</strong> off</span>
     <span>top value score <strong>${topScore}</strong></span>`;
 }

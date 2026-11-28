@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/robbygmc/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/robbygmc/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 
-A static Black Friday / Cyber Monday deal finder. Every deal was found and
+A static Black Friday / Cyber Monday deal finder with 29 checked deals
+across five stores (Best Buy, Walmart, Target, Amazon, Newegg) and eight
+categories. Every deal was found and
 checked on 28 Nov 2026; each card shows the product, store, store link, sale
 price, usual price, discount, when the price was checked, where it was read,
 and an honest signal on whether the deal is really a deal (new low, strong
