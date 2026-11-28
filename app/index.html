@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealCheck — Black Friday 2026 deals, checked by hand</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals checked on 28 Nov 2026, each with an honest signal on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Black Friday · Cyber Monday 2026</p>
+    <h1>DealCheck</h1>
+    <p class="lede">Real deals, checked by hand on 28 Nov 2026. Every price says when and where it was read — and every deal carries an honest signal, including the ones that are not worth it.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filters">
+    <label class="control control-search">
+      <span>Search deals</span>
+      <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “Sony”…" autocomplete="off">
+    </label>
+    <label class="control">
+      <span>Category</span>
+      <select id="category"></select>
+    </label>
+    <label class="control">
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="control">
+      <span>Discount</span>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="control">
+      <span>Deal signal</span>
+      <select id="signal">
+        <option value="">All signals</option>
+        <option value="strong">Genuine deals</option>
+        <option value="caution">Handle with care</option>
+      </select>
+    </label>
+    <label class="control">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="score">Value score</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest $ saving</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+    <button id="reset" type="button">Reset</button>
+  </section>
+
+  <p class="summary" id="summary" role="status"></p>
+
+  <section class="comparison" id="comparison" aria-label="Price comparison"></section>
+
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How the signal works</h2>
+    <ul>
+      <li><strong>New low / Strong price</strong> — the cut is deep against a real usual price, with the evidence on the card.</li>
+      <li><strong>Beaten elsewhere</strong> — a genuine discount, but another checked store sells the same product for less.</li>
+      <li><strong>Inflated list price</strong> — the headline percentage is padded by an unrealistic list price; judge the sale price itself.</li>
+      <li><strong>Routine sale</strong> — a small, common discount. Fine if you wanted the product anyway.</li>
+    </ul>
+    <p>Prices were checked on 28 Nov 2026 and can change or sell out during Black Friday weekend. Always confirm the price on the store page before you pay.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealCheck · Prices checked 28 Nov 2026 · Store links open the product at each retailer.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
